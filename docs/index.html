@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameBalcony | Catálogo de Jogos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="container cabecalho-conteudo">
+            <h1>Game<span>Balcony</span></h1>
+
+            <nav>
+                <a href="#inicio">Início</a>
+                <a href="#catalogo">Catálogo</a>
+                <a href="#sobre">Sobre</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="inicio" id="inicio">
+            <div class="container">
+                <p class="subtitulo">SEU UNIVERSO DE JOGOS</p>
+
+                <h2>Explore sua coleção.</h2>
+
+                <p>
+                    Organize seus jogos, acompanhe seu progresso
+                    e registre suas conquistas.
+                </p>
+
+                <a href="#catalogo" class="botao">
+                    Explorar catálogo
+                </a>
+            </div>
+        </section>
+
+        <section class="catalogo container" id="catalogo">
+
+            <div class="titulo-secao">
+                <div>
+                    <p class="subtitulo">SUA BIBLIOTECA</p>
+                    <h2>Catálogo de jogos</h2>
+                </div>
+
+                <button class="botao" id="btnNovoJogo">
+                    + Adicionar jogo
+                </button>
+            </div>
+
+            <div class="barra-filtros">
+                <input
+                    type="text"
+                    id="busca"
+                    placeholder="Pesquisar jogo..."
+                >
+
+                <select id="filtroGenero">
+                    <option value="">Todos os gêneros</option>
+                    <option value="Ação">Ação</option>
+                    <option value="Aventura">Aventura</option>
+                    <option value="RPG">RPG</option>
+                    <option value="Terror">Terror</option>
+                    <option value="FPS">FPS</option>
+                    <option value="Corrida">Corrida</option>
+                    <option value="Estratégia">Estratégia</option>
+                    <option value="Esportes">Esportes</option>
+                    <option value="Simulação">Simulação</option>
+                    <option value="Outro">Outro</option>
+                </select>
+            </div>
+
+            <div id="listaJogos" class="grade-jogos">
+                <p id="mensagemVazia">
+                    Nenhum jogo cadastrado ainda.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="sobre container" id="sobre">
+            <p class="subtitulo">SOBRE O PROJETO</p>
+            <h2>GameBalcony</h2>
+
+            <p>
+                Um espaço para organizar sua biblioteca de jogos,
+                acompanhar horas jogadas e registrar conquistas.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>GameBalcony © 2026 — Catálogo de Jogos</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
